@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HEARTBREAK SZN — EP Artwork &amp; Cassette Packaging | Neha Trivedi</title>
+
+  <meta name="description" content="Case study for Heartbreak SZN (Shanu, Nerak, Vedang) — an independent EP artwork and cassette packaging redesign by Neha Trivedi.">
+  <meta name="author" content="Neha Trivedi">
+
+  <!-- SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Google Fonts: Cormorant Garamond, Cinzel & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Core Portfolio Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=4.4">
+
+  <style>
+    /* ==========================================================================
+       CASE STUDY: HEARTBREAK SZN — EDITORIAL ALBUM ARTWORK FEATURE
+       Visual Language: Warm off-white paper (#F5F2EC / #ECE7DD), charcoal black
+       (#141312), deep burgundy (#7A1214), expressive serif typography, and
+       generous image-led spacing. Original supplied artworks remain untouched.
+       ========================================================================== */
+
+    :root {
+      --hb-bg: #F5F2EC;
+      --hb-bg-alt: #ECE7DD;
+      --hb-surface: #FAF8F4;
+      --hb-ink: #141312;
+      --hb-ink-muted: #524D48;
+      --hb-ink-faint: #7E7872;
+      --hb-red: #7A1214;
+      --hb-red-deep: #5C0B0D;
+      --hb-red-tint: rgba(122, 18, 20, 0.07);
+      --hb-red-border: rgba(122, 18, 20, 0.25);
+      --hb-border: rgba(20, 19, 18, 0.11);
+      --hb-border-subtle: rgba(20, 19, 18, 0.06);
+      --hb-max-w: 1080px;
+      --hb-wide-w: 1220px;
+      --hb-shadow-sm: 0 6px 20px rgba(20, 19, 18, 0.05);
+      --hb-shadow-md: 0 18px 44px rgba(20, 19, 18, 0.08);
+      --hb-shadow-lg: 0 28px 68px rgba(20, 19, 18, 0.14);
+      --hb-serif: 'Cormorant Garamond', 'Cinzel', Georgia, serif;
+    }
+
+    html, body {
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+      background-color: var(--hb-bg) !important;
+      color: var(--hb-ink) !important;
+      font-family: var(--font-sans);
+      margin: 0;
+      padding: 0;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .case-wrapper {
+      position: relative;
+      z-index: 2;
+      background-color: var(--hb-bg);
+      color: var(--hb-ink);
+    }
+
+    /* --------------------------------------------------------------------------
+       1. STICKY TOP NAVIGATION
+       -------------------------------------------------------------------------- */
+    .case-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(245, 242, 236, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--hb-border);
+      padding: 14px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .case-nav-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      padding: 0 4px;
+      font-family: var(--font-sans);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--hb-ink-muted);
+      text-decoration: none;
+      transition: color 0.25s ease, transform 0.25s ease;
+      outline: none;
+    }
+
+    .case-nav-back:hover {
+      color: var(--hb-red);
+      transform: translateX(-3px);
+    }
+
+    .case-nav-back:focus-visible {
+      outline: 2px solid var(--hb-red);
+      outline-offset: 4px;
+    }
+
+    .case-nav-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .case-nav-brand {
+      font-family: var(--font-sans);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--hb-ink);
+    }
+
+    .case-nav-badge {
+      font-family: var(--font-sans);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--hb-red);
+      padding: 4px 10px;
+      border: 1px solid var(--hb-red-border);
+      border-radius: 2px;
+      background: var(--hb-red-tint);
+    }
+
+    /* --------------------------------------------------------------------------
+       GLOBAL LAYOUT CONTAINERS & TYPOGRAPHY
+       -------------------------------------------------------------------------- */
+    .case-container {
+      max-width: var(--hb-max-w);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 28px;
+      box-sizing: border-box;
+    }
+
+    .case-container-wide {
+      max-width: var(--hb-wide-w);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 28px;
+      box-sizing: border-box;
+    }
+
+    .case-section {
+      padding: 96px 0;
+      border-bottom: 1px solid var(--hb-border-subtle);
+      position: relative;
+    }
+
+    .case-section-alt {
+      background-color: var(--hb-bg-alt);
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--hb-red);
+      margin-bottom: 12px;
+    }
+
+    .section-heading {
+      font-family: var(--hb-serif);
+      font-size: clamp(32px, 4.4vw, 52px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.08;
+      color: var(--hb-ink);
+      margin: 0 0 20px;
+    }
+
+    .section-subhead {
+      font-family: var(--font-sans);
+      font-size: clamp(15px, 1.6vw, 17.5px);
+      line-height: 1.7;
+      color: var(--hb-ink-muted);
+      max-width: 640px;
+      margin: 0 0 48px;
+    }
+
+    /* --------------------------------------------------------------------------
+       SECTION A — OPENING
+       -------------------------------------------------------------------------- */
+    .hb-opening {
+      padding: 68px 0 88px;
+      border-bottom: 1px solid var(--hb-border-subtle);
+    }
+
+    .hb-opening-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .hb-opening-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hb-category-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--hb-red);
+      background: var(--hb-red-tint);
+      border: 1px solid var(--hb-red-border);
+      padding: 5px 12px;
+      border-radius: 2px;
+      margin-bottom: 22px;
+    }
+
+    .hb-hero-title {
+      font-family: var(--hb-serif);
+      font-size: clamp(44px, 6.4vw, 82px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 0.96;
+      color: var(--hb-red);
+      margin: 0 0 18px;
+    }
+
+    .hb-hero-artists {
+      font-family: var(--font-sans);
+      font-size: clamp(13px, 1.4vw, 15px);
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--hb-ink);
+      margin: 0 0 28px;
+    }
+
+    .hb-hero-intro {
+      font-family: var(--hb-serif);
+      font-size: clamp(20px, 2.2vw, 25px);
+      font-weight: 500;
+      line-height: 1.5;
+      color: var(--hb-ink);
+      margin: 0 0 24px;
+      max-width: 500px;
+    }
+
+    .hb-unofficial-note {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: var(--hb-ink-faint);
+      border-left: 2px solid var(--hb-red);
+      padding-left: 14px;
+      margin: 0;
+      max-width: 460px;
+    }
+
+    .hb-opening-artwork-wrap {
+      width: 100%;
+    }
+
+    .hb-artwork-frame {
+      width: 100%;
+      background: var(--hb-surface);
+      border: 1px solid var(--hb-border);
+      box-shadow: var(--hb-shadow-lg);
+      overflow: hidden;
+      cursor: zoom-in;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+    }
+
+    .hb-artwork-frame:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 32px 72px rgba(20, 19, 18, 0.16);
+    }
+
+    .hb-artwork-frame:focus-visible {
+      outline: 2px solid var(--hb-red);
+      outline-offset: 4px;
+    }
+
+    .hb-artwork-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+    }
+
+    /* --------------------------------------------------------------------------
+       SECTION B — MAIN ARTWORK EXHIBITION
+       -------------------------------------------------------------------------- */
+    .hb-main-exhibition {
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hb-main-artwork-plate {
+      background: #E8E3D9;
+      padding: clamp(20px, 4vw, 44px);
+      border: 1px solid var(--hb-border);
+      box-shadow: var(--hb-shadow-md);
+      margin-bottom: 20px;
+    }
+
+    .hb-main-artwork-plate .hb-artwork-frame {
+      box-shadow: 0 18px 44px rgba(20, 19, 18, 0.12);
+    }
+
+    .hb-plate-caption {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--hb-ink-faint);
+      margin: 0;
+    }
+
+    /* --------------------------------------------------------------------------
+       SECTION C — VISUAL EXPLORATIONS (VARIED EDITORIAL GALLERY)
+       -------------------------------------------------------------------------- */
+    .hb-gallery-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 64px;
+    }
+
+    .hb-gallery-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .hb-gallery-single-wide {
+      max-width: 720px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .hb-study-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hb-study-caption {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .hb-study-label {
+      font-family: var(--font-sans);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--hb-red);
+    }
+
+    .hb-study-title {
+      font-family: var(--hb-serif);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--hb-ink);
+      margin: 0;
+    }
+
+    /* --------------------------------------------------------------------------
+       SECTION D — TRACKLIST PRESENTATION
+       -------------------------------------------------------------------------- */
+    .hb-tracklist-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .hb-tracklist-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--hb-border);
+    }
+
+    .hb-track-row {
+      display: flex;
+      align-items: baseline;
+      gap: 20px;
+      padding: 20px 4px;
+      border-bottom: 1px solid var(--hb-border);
+      transition: padding-left 0.25s ease, border-color 0.25s ease;
+    }
+
+    .hb-track-row:hover {
+      padding-left: 10px;
+      border-bottom-color: var(--hb-red);
+    }
+
+    .hb-track-num {
+      font-family: var(--font-sans);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: var(--hb-red);
+      flex-shrink: 0;
+    }
+
+    .hb-track-dash {
+      color: var(--hb-ink-faint);
+      font-weight: 400;
+    }
+
+    .hb-track-name {
+      font-family: var(--hb-serif);
+      font-size: clamp(24px, 2.8vw, 32px);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--hb-ink);
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    /* --------------------------------------------------------------------------
+       SECTION E — CASSETTE PACKAGING
+       -------------------------------------------------------------------------- */
+    .hb-cassette-stage {
+      background: #100F0F;
+      color: #FFFFFF;
+      border-radius: 6px;
+      padding: 56px 44px;
+      box-shadow: var(--hb-shadow-lg);
+      display: grid;
+      grid-template-columns: 2.1fr 0.9fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hb-cassette-piece {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hb-cassette-front-img {
+      width: 100%;
+      max-width: 620px;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+      filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.72));
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .hb-cassette-front-img:hover {
+      transform: translateY(-4px);
+    }
+
+    .hb-cassette-spine-img {
+      width: auto;
+      max-height: 400px;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+      filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.68));
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .hb-cassette-spine-img:hover {
+      transform: translateY(-4px);
+    }
+
+    .hb-cassette-caption {
+      margin-top: 18px;
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.58);
+    }
+
+    /* --------------------------------------------------------------------------
+       SECTION F — PROJECT DETAILS
+       -------------------------------------------------------------------------- */
+    .hb-details-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .hb-spec-list {
+      border-top: 1px solid var(--hb-border);
+    }
+
+    .hb-spec-row {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--hb-border);
+      align-items: baseline;
+    }
+
+    .hb-spec-key {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--hb-red);
+    }
+
+    .hb-spec-val {
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--hb-ink);
+    }
+
+    .hb-disciplines-box {
+      background: var(--hb-surface);
+      border: 1px solid var(--hb-border);
+      padding: 32px;
+      box-shadow: var(--hb-shadow-sm);
+    }
+
+    .hb-disciplines-heading {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--hb-red);
+      margin: 0 0 18px;
+    }
+
+    .hb-disciplines-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hb-disciplines-list li {
+      font-family: var(--hb-serif);
+      font-size: 21px;
+      font-weight: 600;
+      color: var(--hb-ink);
+      padding-left: 16px;
+      position: relative;
+      line-height: 1.3;
+    }
+
+    .hb-disciplines-list li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--hb-red);
+    }
+
+    /* --------------------------------------------------------------------------
+       FOOTER NAVIGATION
+       -------------------------------------------------------------------------- */
+    .case-footer {
+      background: #141312;
+      color: #FFFFFF;
+      padding: 56px 0 44px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .case-footer-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 40px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.78);
+      text-decoration: none;
+      transition: color 0.25s ease, transform 0.25s ease;
+    }
+
+    .footer-nav-link:hover {
+      color: #FFFFFF;
+      transform: translateX(4px);
+    }
+
+    .footer-nav-prev:hover {
+      transform: translateX(-4px);
+    }
+
+    .footer-nav-center {
+      color: #F5F2EC;
+      border: 1px solid rgba(122, 18, 20, 0.6);
+      padding: 8px 20px;
+      border-radius: 2px;
+      background: rgba(122, 18, 20, 0.22);
+    }
+
+    .footer-nav-center:hover {
+      background: var(--hb-red);
+      transform: none;
+    }
+
+    .footer-credits {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.45);
+      letter-spacing: 0.05em;
+    }
+
+    /* --------------------------------------------------------------------------
+       LIGHTBOX MODAL
+       -------------------------------------------------------------------------- */
+    .lightbox-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: rgba(14, 13, 12, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      box-sizing: border-box;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.22s ease, visibility 0.22s ease;
+    }
+
+    .lightbox-modal.is-active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .lightbox-img {
+      max-width: 92vw;
+      max-height: 84vh;
+      object-fit: contain;
+      border-radius: 3px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.7);
+      display: block;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+      font-size: 26px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease, color 0.2s ease;
+      touch-action: manipulation;
+    }
+
+    .lightbox-close:hover {
+      background: var(--hb-red);
+      border-color: var(--hb-red);
+    }
+
+    /* --------------------------------------------------------------------------
+       RESPONSIVE BREAKPOINTS
+       -------------------------------------------------------------------------- */
+    @media (max-width: 900px) {
+      .hb-opening-grid,
+      .hb-gallery-pair,
+      .hb-tracklist-grid,
+      .hb-details-grid,
+      .hb-cassette-stage {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .hb-cassette-stage {
+        padding: 40px 24px;
+      }
+
+      .hb-cassette-spine-img {
+        max-height: 300px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .case-nav {
+        padding: 10px 16px;
+      }
+
+      .case-nav-brand {
+        display: none;
+      }
+
+      .case-container,
+      .case-container-wide {
+        padding: 0 18px;
+      }
+
+      .hb-opening {
+        padding: 40px 0 64px;
+      }
+
+      .case-section {
+        padding: 64px 0;
+      }
+
+      .hb-gallery-stack {
+        gap: 44px;
+      }
+
+      .hb-spec-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .case-footer-nav {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+      }
+
+      .footer-nav-link {
+        justify-content: center;
+      }
+
+      .footer-credits {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="case-wrapper">
+
+    <!-- Sticky Top Navigation -->
+    <header class="case-nav" role="banner">
+      <a href="index.html#graphic-design" class="case-nav-back" aria-label="Back to Graphic Design cassette archive">
+        <span aria-hidden="true">←</span> BACK TO GRAPHIC DESIGN
+      </a>
+      <div class="case-nav-right">
+        <span class="case-nav-brand">HEARTBREAK SZN</span>
+        <span class="case-nav-badge">PERSONAL PROJECT</span>
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <!-- ====================================================================
+           SECTION A — OPENING
+           ==================================================================== -->
+      <section class="hb-opening" aria-labelledby="hb-hero-title">
+        <div class="case-container-wide">
+          <div class="hb-opening-grid">
+
+            <div class="hb-opening-text">
+              <span class="hb-category-tag">PERSONAL PROJECT / UNOFFICIAL ALBUM REDESIGN</span>
+              <h1 class="hb-hero-title" id="hb-hero-title">HEARTBREAK SZN</h1>
+              <p class="hb-hero-artists">SHANU · NERAK · VEDANG</p>
+              <p class="hb-hero-intro">
+                An independent reinterpretation of Heartbreak SZN, exploring heartbreak through expressive typography, distorted imagery, handwritten elements and a restrained palette of deep red, black and off-white.
+              </p>
+              <p class="hb-unofficial-note">
+                Personal visual interpretation and packaging concept — not commissioned by the artists or associated with an official release.
+              </p>
+            </div>
+
+            <div class="hb-opening-artwork-wrap">
+              <div class="hb-artwork-frame" tabindex="0" role="button" aria-label="Enlarge Heartbreak SZN main cover artwork">
+                <img src="assets/images/heartbreak-szn-cover.jpg" alt="Heartbreak SZN cover artwork featuring two monochrome figures and deep-red serif typography on off-white paper" width="1024" height="1024" loading="eager">
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION B — MAIN ARTWORK
+           ==================================================================== -->
+      <section class="case-section case-section-alt" id="main-artwork" aria-labelledby="heading-main-artwork">
+        <div class="case-container">
+          <div class="hb-main-exhibition">
+            <span class="section-eyebrow">01 / Cover Artwork</span>
+            <h2 class="section-heading" id="heading-main-artwork">Heartbreak SZN</h2>
+            <p class="section-subhead" style="margin-left: auto; margin-right: auto;">
+              Two contrasting figures framed beneath condensed deep-red serif lettering on warm off-white textured paper.
+            </p>
+
+            <div class="hb-main-artwork-plate">
+              <div class="hb-artwork-frame" tabindex="0" role="button" aria-label="View full Heartbreak SZN final cover artwork">
+                <img src="assets/images/heartbreak-szn-cover.jpg" alt="Heartbreak SZN final cover artwork featuring two figures and deep-red Heartbreak SZN typography" width="1024" height="1024" loading="lazy">
+              </div>
+            </div>
+            <p class="hb-plate-caption">Cover Artwork · Tap or click to inspect full resolution</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION C — VISUAL EXPLORATIONS
+           ==================================================================== -->
+      <section class="case-section" id="explorations" aria-labelledby="heading-explorations">
+        <div class="case-container-wide">
+          <span class="section-eyebrow">02 / Visual Explorations</span>
+          <h2 class="section-heading" id="heading-explorations">Imagery, Texture &amp; Typography</h2>
+          <p class="section-subhead">
+            Original visual studies developed around the EP’s motifs — pressed florals, handwritten ink and marker lettering, distorted portraiture, and postage-stamp framing.
+          </p>
+
+          <div class="hb-gallery-stack">
+
+            <!-- Pair 1: Rose & Dear Diary -->
+            <div class="hb-gallery-pair">
+              <article class="hb-study-card">
+                <div class="hb-artwork-frame" tabindex="0" role="button" aria-label="View rose artwork study">
+                  <img src="assets/images/heartbreak-szn-rose.jpg" alt="Pressed deep-red rose held with a bandage strip on off-white textured paper" width="1024" height="1024" loading="lazy">
+                </div>
+                <div class="hb-study-caption">
+                  <span class="hb-study-label">BOTANICAL STUDY</span>
+                  <h3 class="hb-study-title">Bandaged Rose</h3>
+                </div>
+              </article>
+
+              <article class="hb-study-card">
+                <div class="hb-artwork-frame" tabindex="0" role="button" aria-label="View Dear Diary artwork study">
+                  <img src="assets/images/heartbreak-szn-dear-diary.jpg" alt="Pressed deep-red rose taped with bandage beside hand-lettered red Dear Diary typography" width="1024" height="1024" loading="lazy">
+                </div>
+                <div class="hb-study-caption">
+                  <span class="hb-study-label">LETTERING &amp; MOTIF</span>
+                  <h3 class="hb-study-title">Dear Diary</h3>
+                </div>
+              </article>
+            </div>
+
+            <!-- Pair 2: Handwritten Artists & Alternate Title Portrait -->
+            <div class="hb-gallery-pair">
+              <article class="hb-study-card">
+                <div class="hb-artwork-frame" tabindex="0" role="button" aria-label="View handwritten artist names artwork">
+                  <img src="assets/images/heartbreak-szn-artists.jpg" alt="Handwritten deep-red lettering reading shanu, nerak, vedang on off-white paper" width="1024" height="1024" loading="lazy">
+                </div>
+                <div class="hb-study-caption">
+                  <span class="hb-study-label">HANDWRITTEN CREDITS</span>
+                  <h3 class="hb-study-title">Shanu, Nerak, Vedang</h3>
+                </div>
+              </article>
+
+              <article class="hb-study-card">
+                <div class="hb-artwork-frame" tabindex="0" role="button" aria-label="View alternate Heartbreak SZN title and portrait treatment">
+                  <img src="assets/images/heartbreak-szn-portrait-title.jpg" alt="Monochrome portrait composition with pixelated red Heartbreak szn title treatment" width="1024" height="1024" loading="lazy">
+                </div>
+                <div class="hb-study-caption">
+                  <span class="hb-study-label">ALTERNATE TREATMENT</span>
+                  <h3 class="hb-study-title">Portrait &amp; Dithered Title Study</h3>
+                </div>
+              </article>
+            </div>
+
+            <!-- Single Featured Study: Postage Stamp Portrait -->
+            <div class="hb-gallery-single-wide">
+              <article class="hb-study-card">
+                <div class="hb-artwork-frame" tabindex="0" role="button" aria-label="View postage stamp portrait composition">
+                  <img src="assets/images/heartbreak-szn-stamp.jpg" alt="Monochrome figure framed within a perforated postage stamp border on olive-grey paper" width="1024" height="1024" loading="lazy">
+                </div>
+                <div class="hb-study-caption">
+                  <span class="hb-study-label">ARCHIVAL FRAMING</span>
+                  <h3 class="hb-study-title">Postage Stamp Portrait</h3>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION D — TRACKLIST
+           ==================================================================== -->
+      <section class="case-section case-section-alt" id="tracklist" aria-labelledby="heading-tracklist">
+        <div class="case-container">
+          <span class="section-eyebrow">03 / Tracklist</span>
+          <h2 class="section-heading" id="heading-tracklist">Four Tracks</h2>
+
+          <div class="hb-tracklist-grid">
+            <div class="hb-artwork-frame" tabindex="0" role="button" aria-label="View original calligraphic tracklist artwork">
+              <img src="assets/images/heartbreak-szn-tracklist.jpg" alt="Original deep-red script typography listing Laapata, Iss Tarah, Talaash, and Dilaase on off-white paper" width="1024" height="1024" loading="lazy">
+            </div>
+
+            <ol class="hb-tracklist-list" aria-label="Heartbreak SZN Tracklist">
+              <li class="hb-track-row">
+                <span class="hb-track-num">01</span>
+                <span class="hb-track-dash" aria-hidden="true">—</span>
+                <span class="hb-track-name">LAAPATA</span>
+              </li>
+              <li class="hb-track-row">
+                <span class="hb-track-num">02</span>
+                <span class="hb-track-dash" aria-hidden="true">—</span>
+                <span class="hb-track-name">ISS TARAH</span>
+              </li>
+              <li class="hb-track-row">
+                <span class="hb-track-num">03</span>
+                <span class="hb-track-dash" aria-hidden="true">—</span>
+                <span class="hb-track-name">TALAASH</span>
+              </li>
+              <li class="hb-track-row">
+                <span class="hb-track-num">04</span>
+                <span class="hb-track-dash" aria-hidden="true">—</span>
+                <span class="hb-track-name">DILAASE</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION E — CASSETTE PACKAGING
+           ==================================================================== -->
+      <section class="case-section" id="packaging" aria-labelledby="heading-packaging">
+        <div class="case-container-wide">
+          <span class="section-eyebrow">04 / Physical Format</span>
+          <h2 class="section-heading" id="heading-packaging">Cassette Packaging</h2>
+          <p class="section-subhead">
+            Front shell and narrow spine designs translating the off-white paper label, deep red band and figures onto physical magnetic tape packaging.
+          </p>
+
+          <div class="hb-cassette-stage">
+            <div class="hb-cassette-piece">
+              <img src="assets/images/heartbreak-szn-front.png" alt="Heartbreak SZN front-facing transparent black cassette shell with paper label, Side B marking, red band, title typography and two figures" class="hb-cassette-front-img" tabindex="0" role="button" aria-label="Enlarge Heartbreak SZN cassette front packaging">
+              <span class="hb-cassette-caption">Cassette Front — Side B Shell &amp; Label</span>
+            </div>
+
+            <div class="hb-cassette-piece">
+              <img src="assets/images/heartbreak-szn-spine.png" alt="Heartbreak SZN narrow black cassette spine with cream and deep-red Heartbreak SZN vertical label" class="hb-cassette-spine-img" tabindex="0" role="button" aria-label="Enlarge Heartbreak SZN cassette spine packaging">
+              <span class="hb-cassette-caption">Cassette Spine</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION F — PROJECT DETAILS
+           ==================================================================== -->
+      <section class="case-section case-section-alt" id="project-details" aria-labelledby="heading-details">
+        <div class="case-container">
+          <span class="section-eyebrow">05 / Colophon</span>
+          <h2 class="section-heading" id="heading-details">Project Details</h2>
+
+          <div class="hb-details-grid">
+            <div class="hb-spec-list">
+              <div class="hb-spec-row">
+                <span class="hb-spec-key">PROJECT</span>
+                <span class="hb-spec-val">HEARTBREAK SZN</span>
+              </div>
+              <div class="hb-spec-row">
+                <span class="hb-spec-key">ARTISTS</span>
+                <span class="hb-spec-val">SHANU, NERAK, VEDANG</span>
+              </div>
+              <div class="hb-spec-row">
+                <span class="hb-spec-key">FORMAT</span>
+                <span class="hb-spec-val">EP ARTWORK / CASSETTE PACKAGING</span>
+              </div>
+              <div class="hb-spec-row">
+                <span class="hb-spec-key">TYPE</span>
+                <span class="hb-spec-val">PERSONAL PROJECT / UNOFFICIAL REDESIGN</span>
+              </div>
+              <div class="hb-spec-row">
+                <span class="hb-spec-key">TRACKS</span>
+                <span class="hb-spec-val">4</span>
+              </div>
+            </div>
+
+            <div class="hb-disciplines-box">
+              <h3 class="hb-disciplines-heading">Creative Disciplines</h3>
+              <ul class="hb-disciplines-list">
+                <li>Art direction</li>
+                <li>Album artwork</li>
+                <li>Typography</li>
+                <li>Image treatment</li>
+                <li>Cassette packaging</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer Navigation -->
+    <footer class="case-footer" role="contentinfo">
+      <div class="case-container">
+        <nav class="case-footer-nav" aria-label="Portfolio Project Navigation">
+          <a href="case-study-art-against-fascists.html" class="footer-nav-link footer-nav-prev">
+            <span aria-hidden="true">←</span> PREVIOUS: ART AGAINST FASCISTS
+          </a>
+          <a href="index.html#graphic-design" class="footer-nav-link footer-nav-center">
+            BACK TO GRAPHIC DESIGN
+          </a>
+          <a href="case-study-kabhi-kabhi.html" class="footer-nav-link footer-nav-next">
+            NEXT: KABHI KABHI <span aria-hidden="true">→</span>
+          </a>
+        </nav>
+
+        <div class="footer-credits">
+          <span>Neha Trivedi — Graphic Designer || Aspiring Filmmaker</span>
+          <span>Heartbreak SZN · Personal Project</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Lightbox Modal for Uncropped Artwork Inspection -->
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Artwork Lightbox Preview" tabindex="-1">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close artwork preview">×</button>
+    <img src="" alt="" class="lightbox-img" id="lightbox-img">
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const lightbox = document.getElementById('lightbox-modal');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxClose = document.getElementById('lightbox-close');
+      let lastTrigger = null;
+
+      const openLightbox = (src, alt, triggerEl) => {
+        if (!lightbox || !lightboxImg) return;
+        lastTrigger = triggerEl || document.activeElement;
+        lightboxImg.src = src;
+        lightboxImg.alt = alt || 'Enlarged artwork view';
+        lightbox.classList.add('is-active');
+        lightbox.setAttribute('aria-hidden', 'false');
+        document.documentElement.style.overflow = 'hidden';
+        document.body.style.overflow = 'hidden';
+        if (lightboxClose) {
+          setTimeout(() => lightboxClose.focus(), 50);
+        }
+      };
+
+      const closeLightbox = () => {
+        if (!lightbox) return;
+        lightbox.classList.remove('is-active');
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.documentElement.style.overflow = '';
+        document.body.style.overflow = '';
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus();
+        }
+      };
+
+      if (lightboxClose) {
+        lightboxClose.addEventListener('click', closeLightbox);
+      }
+
+      if (lightbox) {
+        lightbox.addEventListener('click', (e) => {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox && lightbox.classList.contains('is-active')) {
+          closeLightbox();
+        }
+      });
+
+      const clickables = document.querySelectorAll('.hb-artwork-frame, .hb-cassette-stage img');
+      clickables.forEach(item => {
+        const img = item.tagName === 'IMG' ? item : item.querySelector('img');
+        if (!img) return;
+
+        item.addEventListener('click', (e) => {
+          e.preventDefault();
+          openLightbox(img.src, img.alt, item);
+        });
+
+        item.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openLightbox(img.src, img.alt, item);
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

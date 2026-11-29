@@ -352,11 +352,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (!stage || !track || slots.length === 0) return;
 
-    const NUM_PROJECTS = 4;
-    const TOTAL_ITEMS = slots.length; // 28 items (7 sets of 4)
+    const NUM_PROJECTS = 5;
+    const TOTAL_ITEMS = slots.length; // 35 items (7 sets of 5)
 
     // ------------------------------------------------------------------------
-    // Verified Data-Driven Graphic Design Project Registry (Strictly 4 Projects)
+    // Verified Data-Driven Graphic Design Project Registry (5 Projects)
     // ------------------------------------------------------------------------
     const CASSETTE_PROJECTS = [
           {
@@ -423,6 +423,22 @@ document.addEventListener('DOMContentLoaded', () => {
                 "previewArtworkImage": "assets/images/fascists-poster-01.jpg",
                 "artworkImage": "assets/images/fascists-front.png",
                 "spineImage": "assets/images/fascists-spine.png"
+          },
+          {
+                "id": "heartbreak-szn",
+                "badge": "PERSONAL PROJECT",
+                "title": "HEARTBREAK SZN",
+                "artist": "SHANU · NERAK · VEDANG",
+                "category": "UNOFFICIAL ALBUM REDESIGN",
+                "type": "Personal Project",
+                "role": "Art Direction, Album Artwork, Typography, Image Treatment & Cassette Packaging",
+                "software": "",
+                "shortDescription": "An independent reinterpretation of Heartbreak SZN, exploring heartbreak through expressive typography, distorted imagery, handwritten elements and a restrained palette of deep red, black and off-white.",
+                "metadataLine": "EP ARTWORK · CASSETTE PACKAGING · 4 TRACKS",
+                "caseStudyUrl": "case-study-heartbreak-szn.html",
+                "previewArtworkImage": "assets/images/heartbreak-szn-cover.jpg",
+                "artworkImage": "assets/images/heartbreak-szn-front.png",
+                "spineImage": "assets/images/heartbreak-szn-spine.png"
           }
     ];
 
@@ -701,8 +717,8 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
-    // State: Start at middle set (item 12, Project 01: Kabhi Kabhi)
-    let targetIndex = 12;
+    // State: Start at middle set (item 15, Project 01: Kabhi Kabhi)
+    let targetIndex = 15;
     let currentIndex = targetIndex;
     let isDragging = false;
     let hasDragged = false;
