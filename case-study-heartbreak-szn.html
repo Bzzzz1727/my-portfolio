@@ -587,6 +587,74 @@
       color: var(--hb-red);
     }
 
+    /* Spotify Action Button & Archive Embed */
+    .hb-opening-actions {
+      margin-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hb-spotify-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      padding: 12px 24px;
+      background: var(--hb-ink);
+      color: var(--hb-bg);
+      border: 1px solid var(--hb-ink);
+      border-radius: 2px;
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .hb-spotify-btn:hover {
+      background: var(--hb-red);
+      border-color: var(--hb-red);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    .hb-spotify-btn:focus-visible {
+      outline: 2px solid var(--hb-red);
+      outline-offset: 4px;
+    }
+
+    .hb-spotify-card {
+      margin-top: 56px;
+      background: var(--hb-surface);
+      border: 1px solid var(--hb-border);
+      padding: 36px 32px;
+      box-shadow: var(--hb-shadow-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 22px;
+    }
+
+    .hb-spotify-card-label {
+      font-family: var(--font-sans);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--hb-red);
+      margin: 0;
+    }
+
+    .hb-spotify-embed {
+      width: 100%;
+      max-width: 620px;
+    }
+
     /* --------------------------------------------------------------------------
        FOOTER NAVIGATION
        -------------------------------------------------------------------------- */
@@ -809,15 +877,28 @@
           <div class="hb-opening-grid">
 
             <div class="hb-opening-text">
-              <span class="hb-category-tag">PERSONAL PROJECT / UNOFFICIAL ALBUM REDESIGN</span>
+              <span class="hb-category-tag">PERSONAL PROJECT / UNOFFICIAL REDESIGN</span>
               <h1 class="hb-hero-title" id="hb-hero-title">HEARTBREAK SZN</h1>
               <p class="hb-hero-artists">SHANU · NERAK · VEDANG</p>
               <p class="hb-hero-intro">
-                An independent reinterpretation of Heartbreak SZN, exploring heartbreak through expressive typography, distorted imagery, handwritten elements and a restrained palette of deep red, black and off-white.
+                An independent visual reinterpretation of Heartbreak SZN, exploring heartbreak through expressive typography, distorted imagery, handwritten details and a restrained palette of deep red, black and off-white.
               </p>
               <p class="hb-unofficial-note">
                 Personal visual interpretation and packaging concept — not commissioned by the artists or associated with an official release.
               </p>
+              <div class="hb-opening-actions">
+                <a href="https://open.spotify.com/album/3yITxeVGMNng6E6nTklMog?si=77de633b6e594588"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="hb-spotify-btn"
+                   aria-label="Listen to Heartbreak SZN EP on Spotify">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                  </svg>
+                  <span>LISTEN ON SPOTIFY</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
             </div>
 
             <div class="hb-opening-artwork-wrap">
@@ -1012,7 +1093,11 @@
               </div>
               <div class="hb-spec-row">
                 <span class="hb-spec-key">FORMAT</span>
-                <span class="hb-spec-val">EP ARTWORK / CASSETTE PACKAGING</span>
+                <span class="hb-spec-val">EP ARTWORK &amp; CASSETTE PACKAGING</span>
+              </div>
+              <div class="hb-spec-row">
+                <span class="hb-spec-key">SOFTWARE</span>
+                <span class="hb-spec-val">ADOBE PHOTOSHOP</span>
               </div>
               <div class="hb-spec-row">
                 <span class="hb-spec-key">TYPE</span>
@@ -1028,11 +1113,39 @@
               <h3 class="hb-disciplines-heading">Creative Disciplines</h3>
               <ul class="hb-disciplines-list">
                 <li>Art direction</li>
-                <li>Album artwork</li>
+                <li>Album cover design</li>
                 <li>Typography</li>
                 <li>Image treatment</li>
                 <li>Cassette packaging</li>
               </ul>
+            </div>
+          </div>
+
+          <div class="hb-spotify-card">
+            <p class="hb-spotify-card-label">HEARTBREAK SZN — SHANU · NERAK · VEDANG</p>
+            <a href="https://open.spotify.com/album/3yITxeVGMNng6E6nTklMog?si=77de633b6e594588"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hb-spotify-btn"
+               aria-label="Listen to the Heartbreak SZN EP on Spotify">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+              </svg>
+              <span>LISTEN ON SPOTIFY</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <div class="hb-spotify-embed">
+              <iframe
+                style="border-radius:10px"
+                src="https://open.spotify.com/embed/album/3yITxeVGMNng6E6nTklMog"
+                width="100%"
+                height="152"
+                frameBorder="0"
+                allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"
+                title="Heartbreak SZN EP by Shanu, Nerak, Vedang on Spotify">
+              </iframe>
             </div>
           </div>
         </div>
