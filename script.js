@@ -529,7 +529,7 @@ document.addEventListener('DOMContentLoaded', () => {
           modalImg.alt = `${project.title} Artwork`;
           const frame = modalImg.closest('.preview-artwork-frame');
           if (frame) {
-            if (project.id === 'satyajit-ray-tshirt') {
+            if (project.id === 'satyajit-ray-tshirt' || project.id === 'dont-try-this-at-home') {
               frame.classList.add('is-portrait-frame');
             } else {
               frame.classList.remove('is-portrait-frame');
@@ -1311,6 +1311,45 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
+    // ------------------------------------------------------------------------
+    // 8. EP Poster Design Integration: DON'T TRY THIS AT HOME
+    // ------------------------------------------------------------------------
+    const DONT_TRY_THIS_AT_HOME_PROJECT = {
+      id: "dont-try-this-at-home",
+      badge: "EP POSTER DESIGN",
+      title: "DON'T TRY THIS AT HOME",
+      artist: "SEEDHE MAUT, KR$NA",
+      category: "POSTER DESIGN",
+      type: "EP Poster Design",
+      role: "EP Poster Design",
+      software: "Adobe Photoshop",
+      shortDescription: "Poster artwork created for Seedhe Maut and kr$na's EP, Don't Try This At Home.",
+      metadataLine: "EP POSTER DESIGN · POSTER DESIGN · ADOBE PHOTOSHOP",
+      artworkImage: "assets/images/dont-try-this-at-home-poster.jpg",
+      previewArtworkImage: "assets/images/dont-try-this-at-home-poster.jpg",
+      caseStudyUrl: "case-study-dont-try-this-at-home.html"
+    };
+
+    const posterCard = document.getElementById('dont-try-this-at-home-card');
+    if (posterCard) {
+      posterCard.addEventListener('click', (e) => {
+        if (e.target.closest('#dont-try-poster-explore-btn, .hover-cta-pill')) {
+          return;
+        }
+        window.location.href = DONT_TRY_THIS_AT_HOME_PROJECT.caseStudyUrl;
+      });
+
+      posterCard.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          if (e.target.closest('#dont-try-poster-explore-btn, .hover-cta-pill')) {
+            return;
+          }
+          e.preventDefault();
+          window.location.href = DONT_TRY_THIS_AT_HOME_PROJECT.caseStudyUrl;
+        }
+      });
+    }
+
     // Expose clean helper for verification and integration
     window.__cassetteCarousel = {
       setIndex: (i) => {
@@ -1322,6 +1361,7 @@ document.addEventListener('DOMContentLoaded', () => {
       getCenterIndex: () => activeCenterIndex,
       getProjects: () => CASSETTE_PROJECTS,
       getFreelanceProject: () => SATYAJIT_RAY_PROJECT,
+      getPosterProject: () => DONT_TRY_THIS_AT_HOME_PROJECT,
       openPreview: (p) => openExpandedPreview(p, true)
     };
   };

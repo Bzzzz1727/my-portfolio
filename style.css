@@ -1253,6 +1253,11 @@ body {
   transform: scale(1.02);
 }
 
+.browser-img-pixel {
+  object-position: center center;
+  image-rendering: pixelated;
+}
+
 /* Overlay hint on live preview */
 .browser-overlay-hint {
   position: absolute;
@@ -1648,10 +1653,46 @@ body {
   max-width: 520px;
 }
 
+.web-project-tagline {
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1.25vw, 17px);
+  font-style: italic;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
+  margin: -6px 0 14px 0;
+  line-height: 1.4;
+}
+
+.web-project-specs {
+  border-left: 2px solid var(--blood-red);
+  padding-left: 14px;
+  margin: 0 0 clamp(22px, 3vh, 28px) 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.web-spec-line {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.web-spec-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--blood-red);
+  margin-right: 8px;
+}
+
 .web-project-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
 }
 
 /* CTA button for live project */
@@ -1696,6 +1737,49 @@ body {
 .web-cta-btn:focus-visible {
   outline: 2px solid var(--blood-red);
   outline-offset: 3px;
+}
+
+.web-cta-secondary {
+  border-color: rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.web-cta-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.45);
+  color: var(--paper-white);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+.web-case-link-row {
+  margin-top: 14px;
+}
+
+.web-case-study-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.68);
+  text-decoration: none;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.web-case-study-link:hover {
+  color: var(--blood-red);
+}
+
+.web-case-study-link .arrow-glyph {
+  transition: transform 0.25s ease;
+}
+
+.web-case-study-link:hover .arrow-glyph {
+  transform: translateX(4px);
 }
 
 /* Status Pill for In-Development Project */
@@ -1823,8 +1907,16 @@ body {
   .schematic-window {
     display: none;
   }
+  .web-project-actions {
+    width: 100%;
+  }
   .web-cta-btn {
     width: 100%;
+    justify-content: center;
+  }
+  .web-case-link-row {
+    width: 100%;
+    display: flex;
     justify-content: center;
   }
   .web-status-pill {
@@ -4380,11 +4472,15 @@ body.preview-modal-open {
 .freelance-card-container {
   width: 100%;
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
   perspective: 1000px;
 }
 
 .freelance-card {
+  flex: 0 1 440px;
   width: 100%;
   max-width: 440px;
   display: flex;
@@ -4466,6 +4562,12 @@ body.preview-modal-open {
   align-items: center;
 }
 
+@media (min-width: 969px) {
+  .freelance-card-image-box {
+    aspect-ratio: 682 / 1024;
+  }
+}
+
 .freelance-mockup-img {
   width: 100%;
   height: auto;
@@ -4475,6 +4577,10 @@ body.preview-modal-open {
   border-radius: 4px;
   filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.8));
   transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.freelance-poster-img {
+  aspect-ratio: 768 / 1024;
 }
 
 .freelance-card:hover .freelance-mockup-img {

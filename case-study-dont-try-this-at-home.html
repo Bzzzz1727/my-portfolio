@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DON'T TRY THIS AT HOME — EP Poster Design | Neha Trivedi</title>
+
+  <meta name="description" content="Case study for DON'T TRY THIS AT HOME — EP poster design created for Seedhe Maut and kr$na's EP in Adobe Photoshop by Neha Trivedi.">
+  <meta name="author" content="Neha Trivedi">
+
+  <!-- SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Google Fonts: Inter, Cinzel & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Core Portfolio Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=4.5">
+
+  <style>
+    /* ==========================================================================
+       CASE STUDY: DON'T TRY THIS AT HOME — EP POSTER DESIGN
+       Visual Identity: Black (#000000 / #080808), Paper White (#FFFFFF),
+       Deep Red (#B51220). Original poster artwork preserved untouched.
+       ========================================================================== */
+
+    :root {
+      --case-max-w: 1040px;
+      --case-wide-w: 1200px;
+      --case-border: rgba(255, 255, 255, 0.08);
+      --case-border-hover: rgba(255, 255, 255, 0.18);
+      --case-text-muted: rgba(255, 255, 255, 0.72);
+      --case-text-faint: rgba(255, 255, 255, 0.45);
+      --case-bg-dark: #080808;
+    }
+
+    html {
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    body.case-page {
+      background-color: var(--ink-black, #000000);
+      color: var(--paper-white, #FFFFFF);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans, 'Inter', sans-serif);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* --------------------------------------------------------------------------
+       1. STICKY TOP NAVIGATION
+       -------------------------------------------------------------------------- */
+    .case-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--case-border);
+      padding: 18px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .case-nav-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .case-nav-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.75);
+      text-decoration: none;
+      transition: color 0.25s ease, transform 0.25s ease;
+      outline: none;
+    }
+
+    .case-nav-back:hover {
+      color: var(--blood-red, #B51220);
+      transform: translateX(-3px);
+    }
+
+    .case-nav-back:focus-visible {
+      color: var(--blood-red, #B51220);
+      outline: 2px solid var(--blood-red, #B51220);
+      outline-offset: 4px;
+    }
+
+    .case-nav-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .case-nav-brand {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--paper-white);
+    }
+
+    .case-nav-badge {
+      font-family: var(--font-sans);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--blood-red, #B51220);
+      padding: 4px 10px;
+      border: 1px solid rgba(181, 18, 32, 0.4);
+      border-radius: 2px;
+      background: rgba(181, 18, 32, 0.08);
+    }
+
+    /* --------------------------------------------------------------------------
+       2. HERO & LARGE ORIGINAL POSTER PRESENTATION
+       -------------------------------------------------------------------------- */
+    .case-hero {
+      padding: 64px 24px 56px;
+      max-width: var(--case-wide-w);
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      box-sizing: border-box;
+    }
+
+    .case-hero-pre {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-sans);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--blood-red, #B51220);
+      margin-bottom: 16px;
+    }
+
+    .case-hero-pre .badge-dot {
+      font-size: 8px;
+      line-height: 1;
+    }
+
+    .case-hero-title {
+      font-family: var(--font-sans);
+      font-size: clamp(36px, 6vw, 70px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      text-transform: uppercase;
+      color: var(--paper-white);
+      margin: 0 0 14px;
+      line-height: 1.05;
+    }
+
+    .case-hero-artists {
+      font-family: var(--font-sans);
+      font-size: clamp(13px, 1.8vw, 16px);
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.88);
+      margin: 0 0 18px;
+    }
+
+    .case-hero-subtitle {
+      font-family: var(--font-sans);
+      font-size: clamp(14.5px, 1.6vw, 17px);
+      font-weight: 400;
+      line-height: 1.65;
+      color: var(--case-text-muted);
+      margin: 0 auto 30px;
+      max-width: 640px;
+    }
+
+    .case-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 48px;
+    }
+
+    .spotify-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      padding: 12px 24px;
+      background: var(--blood-red, #B51220);
+      color: #FFFFFF;
+      border: 1px solid var(--blood-red, #B51220);
+      border-radius: 3px;
+      font-family: var(--font-sans);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .spotify-cta-btn:hover {
+      background: #cf1526;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(181, 18, 32, 0.42);
+    }
+
+    .spotify-cta-btn:focus-visible {
+      outline: 2px solid #FFFFFF;
+      outline-offset: 4px;
+    }
+
+    /* Prominent Large Poster Presentation */
+    .case-poster-stage {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto 20px;
+      position: relative;
+    }
+
+    .case-poster-frame {
+      position: relative;
+      background: radial-gradient(circle at 50% 35%, rgba(181, 18, 32, 0.14) 0%, rgba(10, 10, 10, 0.98) 80%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: clamp(16px, 3vw, 28px);
+      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.96), 0 0 60px rgba(181, 18, 32, 0.16);
+      box-sizing: border-box;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: zoom-in;
+      transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+    }
+
+    .case-poster-frame:hover {
+      border-color: rgba(181, 18, 32, 0.5);
+      box-shadow: 0 40px 96px rgba(0, 0, 0, 0.98), 0 0 72px rgba(181, 18, 32, 0.26);
+      transform: translateY(-3px);
+    }
+
+    .case-poster-frame:focus-visible {
+      outline: 2px solid var(--blood-red, #B51220);
+      outline-offset: 4px;
+    }
+
+    .case-poster-img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 768 / 1024;
+      display: block;
+      border-radius: 4px;
+      object-fit: contain;
+      filter: drop-shadow(0 20px 44px rgba(0, 0, 0, 0.9));
+    }
+
+    .stage-film-corners {
+      position: absolute;
+      inset: 14px;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .stage-cross {
+      position: absolute;
+      font-family: var(--font-mono, monospace);
+      font-size: 13px;
+      line-height: 1;
+      color: rgba(255, 255, 255, 0.28);
+    }
+
+    .stage-cross.tl { top: 0; left: 0; }
+    .stage-cross.tr { top: 0; right: 0; }
+    .stage-cross.bl { bottom: 0; left: 0; }
+    .stage-cross.br { bottom: 0; right: 0; }
+
+    .case-poster-caption {
+      font-family: var(--font-mono, monospace);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--case-text-faint);
+      text-transform: uppercase;
+      margin: 0 0 48px;
+    }
+
+    /* Project Metadata Strip */
+    .case-hero-meta-strip {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto 24px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      border-top: 1px solid var(--case-border);
+      border-bottom: 1px solid var(--case-border);
+      padding: 24px 0;
+      box-sizing: border-box;
+    }
+
+    .case-meta-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      text-align: center;
+    }
+
+    .case-meta-label {
+      font-family: var(--font-sans);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--blood-red, #B51220);
+    }
+
+    .case-meta-val {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--paper-white);
+    }
+
+    /* --------------------------------------------------------------------------
+       3. SPOTIFY EP LINK & EMBED SECTION
+       -------------------------------------------------------------------------- */
+    .case-section {
+      padding: 36px 24px 64px;
+      max-width: var(--case-max-w);
+      width: 100%;
+      margin: 0 auto;
+      box-sizing: border-box;
+    }
+
+    .case-spotify-panel {
+      background: rgba(18, 18, 18, 0.72);
+      border: 1px solid var(--case-border);
+      border-radius: 8px;
+      padding: 40px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+      box-sizing: border-box;
+    }
+
+    .case-spotify-kicker {
+      font-family: var(--font-mono, monospace);
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: var(--blood-red, #B51220);
+      text-transform: uppercase;
+      margin: 0;
+    }
+
+    .case-spotify-heading {
+      font-family: var(--font-sans);
+      font-size: clamp(20px, 2.8vw, 28px);
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+      color: var(--paper-white);
+      margin: 0;
+    }
+
+    .case-spotify-embed {
+      width: 100%;
+      max-width: 620px;
+    }
+
+    /* --------------------------------------------------------------------------
+       4. FOOTER NAVIGATION
+       -------------------------------------------------------------------------- */
+    .case-footer {
+      border-top: 1px solid var(--case-border);
+      padding: 48px 24px 64px;
+      max-width: var(--case-wide-w);
+      width: 100%;
+      margin: 0 auto;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 24px;
+    }
+
+    .footer-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .footer-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      font-family: var(--font-sans);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 12px 24px;
+      border-radius: 3px;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .footer-btn-primary {
+      background: var(--blood-red, #B51220);
+      color: #FFFFFF;
+      border: 1px solid var(--blood-red, #B51220);
+    }
+
+    .footer-btn-primary:hover {
+      background: #cf1526;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(181, 18, 32, 0.4);
+    }
+
+    .footer-btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--paper-white);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .footer-btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.35);
+      transform: translateY(-2px);
+    }
+
+    .footer-credits {
+      font-family: var(--font-mono, monospace);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--case-text-faint);
+    }
+
+    /* --------------------------------------------------------------------------
+       5. LIGHTBOX MODAL
+       -------------------------------------------------------------------------- */
+    .lightbox-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: rgba(6, 6, 6, 0.95);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      box-sizing: border-box;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.22s ease, visibility 0.22s ease;
+    }
+
+    .lightbox-modal.is-active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .lightbox-img {
+      max-width: 92vw;
+      max-height: 88vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.85);
+      display: block;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+      font-size: 26px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease, color 0.2s ease;
+      touch-action: manipulation;
+    }
+
+    .lightbox-close:hover {
+      background: var(--blood-red, #B51220);
+      border-color: var(--blood-red, #B51220);
+    }
+
+    /* --------------------------------------------------------------------------
+       6. RESPONSIVE MEDIA QUERIES
+       -------------------------------------------------------------------------- */
+    @media (max-width: 860px) {
+      .case-hero-meta-strip {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .case-nav {
+        padding: 14px 18px;
+      }
+      .case-nav-brand {
+        display: none;
+      }
+      .case-hero {
+        padding: 40px 16px 36px;
+      }
+      .case-poster-frame {
+        padding: 14px;
+      }
+      .case-hero-meta-strip {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 18px 0;
+      }
+      .case-section {
+        padding: 24px 16px 48px;
+      }
+      .case-spotify-panel {
+        padding: 28px 18px;
+      }
+      .footer-actions {
+        flex-direction: column;
+        width: 100%;
+      }
+      .footer-btn {
+        width: 100%;
+        justify-content: center;
+        box-sizing: border-box;
+      }
+    }
+  </style>
+</head>
+<body class="case-page">
+
+  <!-- Sticky Top Navigation -->
+  <header>
+    <nav class="case-nav" aria-label="Case Study Navigation">
+      <div class="case-nav-left">
+        <a href="index.html#graphic-design" class="case-nav-back">
+          <span class="back-arrow" aria-hidden="true">←</span> BACK TO GRAPHIC DESIGN
+        </a>
+      </div>
+      <div class="case-nav-right">
+        <span class="case-nav-brand">Neha Trivedi</span>
+        <span class="case-nav-badge">EP Poster Design</span>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero Header & Prominent Original Poster Presentation -->
+    <section class="case-hero" aria-label="Project Hero Header">
+
+      <div class="case-hero-pre">
+        <span class="badge-dot" aria-hidden="true">●</span> EP POSTER DESIGN · POSTER DESIGN
+      </div>
+
+      <h1 class="case-hero-title">DON'T TRY THIS AT HOME</h1>
+      <p class="case-hero-artists">SEEDHE MAUT · KR$NA</p>
+
+      <p class="case-hero-subtitle">
+        Poster artwork created for Seedhe Maut and kr$na's EP, <em>Don't Try This At Home</em>.
+      </p>
+
+      <div class="case-hero-actions">
+        <a href="https://open.spotify.com/album/6gw6WWZBRNIwdhIX7xqKpW?si=91502e710f8e4452"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="spotify-cta-btn"
+           aria-label="Listen to Don't Try This At Home EP on Spotify">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+          </svg>
+          <span>LISTEN TO EP ON SPOTIFY</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <!-- Large Prominent Presentation of the Original Poster -->
+      <div class="case-poster-stage">
+        <div class="case-poster-frame"
+             id="poster-lightbox-trigger"
+             tabindex="0"
+             role="button"
+             aria-label="Inspect DON'T TRY THIS AT HOME original poster at full resolution">
+          <div class="stage-film-corners" aria-hidden="true">
+            <span class="stage-cross tl">+</span>
+            <span class="stage-cross tr">+</span>
+            <span class="stage-cross bl">+</span>
+            <span class="stage-cross br">+</span>
+          </div>
+
+          <img src="assets/images/dont-try-this-at-home-poster.jpg"
+               alt="DON'T TRY THIS AT HOME — Original EP poster artwork for Seedhe Maut and kr$na created in Adobe Photoshop"
+               class="case-poster-img"
+               width="768"
+               height="1024">
+        </div>
+      </div>
+
+      <p class="case-poster-caption">
+        ORIGINAL POSTER ARTWORK // CLICK OR TAP TO VIEW FULL SIZE
+      </p>
+
+      <!-- Project Credits & Metadata Strip -->
+      <div class="case-hero-meta-strip">
+        <div class="case-meta-cell">
+          <span class="case-meta-label">PROJECT TYPE</span>
+          <span class="case-meta-val">EP Poster Design</span>
+        </div>
+        <div class="case-meta-cell">
+          <span class="case-meta-label">ARTISTS</span>
+          <span class="case-meta-val">Seedhe Maut, kr$na</span>
+        </div>
+        <div class="case-meta-cell">
+          <span class="case-meta-label">EP</span>
+          <span class="case-meta-val">Don't Try This At Home</span>
+        </div>
+        <div class="case-meta-cell">
+          <span class="case-meta-label">CATEGORY</span>
+          <span class="case-meta-val">Poster Design</span>
+        </div>
+        <div class="case-meta-cell">
+          <span class="case-meta-label">SOFTWARE</span>
+          <span class="case-meta-val">Adobe Photoshop</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Spotify EP Reference Section -->
+    <section class="case-section" aria-label="Spotify EP Link">
+      <div class="case-spotify-panel">
+        <p class="case-spotify-kicker">EP RELEASE // SEEDHE MAUT &amp; KR$NA</p>
+        <h2 class="case-spotify-heading">DON'T TRY THIS AT HOME</h2>
+        <a href="https://open.spotify.com/album/6gw6WWZBRNIwdhIX7xqKpW?si=91502e710f8e4452"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="spotify-cta-btn"
+           aria-label="Open Don't Try This At Home EP on Spotify">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+          </svg>
+          <span>OPEN ON SPOTIFY</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <div class="case-spotify-embed">
+          <iframe
+            style="border-radius:10px"
+            src="https://open.spotify.com/embed/album/6gw6WWZBRNIwdhIX7xqKpW"
+            width="100%"
+            height="152"
+            frameBorder="0"
+            allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+            title="Don't Try This At Home EP by Seedhe Maut and kr$na on Spotify">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Editorial Closing / Navigation Footer -->
+  <footer class="case-footer">
+    <div class="footer-actions">
+      <a href="case-study-satyajit-ray-tshirt.html" class="footer-btn footer-btn-secondary">
+        ← SATYAJIT RAY — T-SHIRT DESIGN
+      </a>
+      <a href="index.html#graphic-design" class="footer-btn footer-btn-primary">
+        RETURN TO GRAPHIC DESIGN
+      </a>
+      <a href="index.html" class="footer-btn footer-btn-secondary">
+        PORTFOLIO HOME
+      </a>
+    </div>
+
+    <div class="footer-credits">
+      NEHA TRIVEDI · © 2026 · DESIGNED &amp; BUILT WITH INTENTION.
+    </div>
+  </footer>
+
+  <!-- Full-Resolution Lightbox Modal -->
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Full-resolution poster view">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close full-resolution poster view">×</button>
+    <img src="assets/images/dont-try-this-at-home-poster.jpg"
+         alt="DON'T TRY THIS AT HOME — Full-resolution EP poster artwork"
+         class="lightbox-img"
+         width="768"
+         height="1024">
+  </div>
+
+  <script>
+    (function () {
+      const trigger = document.getElementById('poster-lightbox-trigger');
+      const modal = document.getElementById('lightbox-modal');
+      const closeBtn = document.getElementById('lightbox-close');
+      if (!trigger || !modal || !closeBtn) return;
+
+      const openLightbox = () => {
+        modal.classList.add('is-active');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
+      };
+
+      const closeLightbox = () => {
+        modal.classList.remove('is-active');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        trigger.focus();
+      };
+
+      trigger.addEventListener('click', openLightbox);
+      trigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightbox();
+        }
+      });
+
+      closeBtn.addEventListener('click', closeLightbox);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.classList.contains('is-active')) {
+          closeLightbox();
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
