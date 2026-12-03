@@ -5055,7 +5055,7 @@ body.preview-modal-open {
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.18;
-  color: rgba(244, 240, 232, 0.94);
+  color: rgba(244, 240, 232, 0.82);
   text-transform: none;
   transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), color 0.22s ease;
 }
@@ -5066,7 +5066,7 @@ body.preview-modal-open {
   font-weight: 400;
   letter-spacing: 0.16em;
   line-height: 1.3;
-  color: rgba(244, 240, 232, 0.38);
+  color: rgba(244, 240, 232, 0.4);
   text-transform: uppercase;
   padding-left: clamp(28px, 2.4vw, 34px);
   transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), color 0.22s ease;
@@ -5093,41 +5093,6 @@ body.preview-modal-open {
   flex-shrink: 0;
   display: inline-block;
   transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), color 0.22s ease;
-}
-
-/* Discreet active section indicator */
-.index-nav-link.is-active .index-entry-num::before {
-  content: '';
-  position: absolute;
-  left: -10px;
-  top: 50%;
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background-color: var(--blood-red);
-  box-shadow: 0 0 8px var(--blood-glow);
-  transform: translateY(-50%);
-}
-
-.index-nav-link.is-active .index-entry-num {
-  color: #e01b2b;
-}
-
-.index-nav-link.is-active .index-entry-title {
-  color: var(--paper-white);
-}
-
-.index-nav-link.is-active .index-entry-title::after {
-  transform: scaleX(0.42);
-  background-color: rgba(181, 18, 32, 0.72);
-}
-
-.index-nav-link.is-active .index-entry-desc {
-  color: rgba(244, 240, 232, 0.58);
-}
-
-.index-nav-link.is-active .index-entry-arrow {
-  color: rgba(181, 18, 32, 0.85);
 }
 
 /* Hover & Keyboard Focus States */
@@ -5333,10 +5298,6 @@ body.preview-modal-open {
 
   .index-entry-arrow {
     font-size: 1.1rem;
-  }
-
-  .index-nav-link.is-active .index-entry-num::before {
-    left: -9px;
   }
 }
 

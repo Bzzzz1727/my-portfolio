@@ -1921,6 +1921,7 @@ document.addEventListener('DOMContentLoaded', () => {
   navLinks.forEach((link) => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
+      link.blur();
       const selector = link.getAttribute('data-index-target') || link.getAttribute('href');
       const targetEl = selector ? document.querySelector(selector) : null;
 
