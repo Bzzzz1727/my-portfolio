@@ -22,8 +22,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const subtitle = document.getElementById('hero-subtitle');
   const heroWrapper = document.querySelector('.hero-content-wrapper') || document.body;
   const heroSection = document.querySelector('.hero-section');
-  const spiralBottomRight = document.querySelector('.spiral-anchor-bottom-right');
-  const spiralTopLeft = document.querySelector('.spiral-anchor-top-left');
+  const spiralBottomLeft = document.querySelector('.spiral-anchor-bottom-left');
+  const spiralTopRight = document.querySelector('.spiral-anchor-top-right');
 
   if (!title || !subtitle) return;
 
@@ -192,29 +192,29 @@ document.addEventListener('DOMContentLoaded', () => {
     const scale = 1.0 - progress * 0.60;
     const opacity = 0.95 * (1.0 - progress);
 
-    if (spiralBottomRight) {
+    if (spiralBottomLeft) {
       if (progress >= 1.0) {
-        spiralBottomRight.style.opacity = '0';
-        spiralBottomRight.style.visibility = 'hidden';
-        spiralBottomRight.style.pointerEvents = 'none';
+        spiralBottomLeft.style.opacity = '0';
+        spiralBottomLeft.style.visibility = 'hidden';
+        spiralBottomLeft.style.pointerEvents = 'none';
       } else {
-        spiralBottomRight.style.visibility = 'visible';
-        spiralBottomRight.style.pointerEvents = 'none';
-        spiralBottomRight.style.opacity = opacity.toFixed(3);
-        spiralBottomRight.style.transform = `translate(-50%, -50%) scale(${scale.toFixed(3)})`;
+        spiralBottomLeft.style.visibility = 'visible';
+        spiralBottomLeft.style.pointerEvents = 'none';
+        spiralBottomLeft.style.opacity = opacity.toFixed(3);
+        spiralBottomLeft.style.transform = `translate(-50%, -50%) scale(${scale.toFixed(3)})`;
       }
     }
 
-    if (spiralTopLeft) {
+    if (spiralTopRight) {
       if (progress >= 1.0) {
-        spiralTopLeft.style.opacity = '0';
-        spiralTopLeft.style.visibility = 'hidden';
-        spiralTopLeft.style.pointerEvents = 'none';
+        spiralTopRight.style.opacity = '0';
+        spiralTopRight.style.visibility = 'hidden';
+        spiralTopRight.style.pointerEvents = 'none';
       } else {
-        spiralTopLeft.style.visibility = 'visible';
-        spiralTopLeft.style.pointerEvents = 'none';
-        spiralTopLeft.style.opacity = opacity.toFixed(3);
-        spiralTopLeft.style.transform = `translate(-50%, -50%) scale(${scale.toFixed(3)})`;
+        spiralTopRight.style.visibility = 'visible';
+        spiralTopRight.style.pointerEvents = 'none';
+        spiralTopRight.style.opacity = opacity.toFixed(3);
+        spiralTopRight.style.transform = `translate(-50%, -50%) scale(${scale.toFixed(3)})`;
       }
     }
   };
@@ -284,15 +284,15 @@ document.addEventListener('DOMContentLoaded', () => {
       document.documentElement.classList.remove('has-cinematic-intro');
       title.style.transform = '';
       subtitle.style.transform = '';
-      if (spiralBottomRight) {
-        spiralBottomRight.style.opacity = '';
-        spiralBottomRight.style.transform = '';
-        spiralBottomRight.style.visibility = '';
+      if (spiralBottomLeft) {
+        spiralBottomLeft.style.opacity = '';
+        spiralBottomLeft.style.transform = '';
+        spiralBottomLeft.style.visibility = '';
       }
-      if (spiralTopLeft) {
-        spiralTopLeft.style.opacity = '';
-        spiralTopLeft.style.transform = '';
-        spiralTopLeft.style.visibility = '';
+      if (spiralTopRight) {
+        spiralTopRight.style.opacity = '';
+        spiralTopRight.style.transform = '';
+        spiralTopRight.style.visibility = '';
       }
     } else {
       rafId = requestAnimationFrame(animate);
@@ -1402,10 +1402,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ==========================================================================
   // 7. VIDEO GALLERY CONTROLLER & DATA REGISTRY
-  // - Centralized data registry for future video & grade additions
+  // - Centralized data registry for future video additions
   // - Inline 16:9 responsive video player
   // - Dedicated cinema viewing overlay with mutual exclusion (no concurrent audio)
-  // - Interactive before/after split slider for colour grading
   // - Keyboard accessibility (Esc to close)
   // ==========================================================================
   window.VIDEO_GALLERY_DATA = {
@@ -1434,19 +1433,6 @@ document.addEventListener('DOMContentLoaded', () => {
         aspectRatio: "16:9",
         description: "A dynamic video edit created in CapCut."
       }
-    ],
-    // Colour Grading Studies (Add new grading items here)
-    colourGrading: [
-      /* Example with Before/After split slider:
-      {
-        title: "Low-Key Narrative Grade",
-        format: "Colour Grading Study",
-        gradedImage: "assets/images/grade-after-01.jpg",
-        originalImage: "assets/images/grade-before-01.jpg", // optional: triggers slider if present
-        software: "DaVinci Resolve Studio",
-        description: "Contrast curve modeling and skin-tone preservation in shadow."
-      }
-      */
     ],
     // Visual Experiments (Section remains hidden until items are added here)
     experiments: [
@@ -1653,150 +1639,7 @@ document.addEventListener('DOMContentLoaded', () => {
       initEditingVideoPlayers();
     };
 
-    // 4. Dynamic Colour Grading Rendering & Split Slider Engine
-    const renderColourGrading = () => {
-      const container = document.getElementById('video-grading-container');
-      if (!container) return;
-
-      const items = window.VIDEO_GALLERY_DATA.colourGrading || [];
-      if (items.length === 0) {
-        container.innerHTML = `
-          <div class="video-curation-slate">
-            <div class="slate-header">
-              <span class="slate-film-dot" aria-hidden="true"></span>
-              <span class="slate-film-text">DA VINCI RESOLVE &amp; PREMIERE PIPELINE</span>
-              <span class="slate-code">LUT ARCHIVE // 01</span>
-            </div>
-            <div class="slate-body">
-              <h4 class="slate-title">Colour Grading Studies In Preparation</h4>
-              <p class="slate-desc">
-                Before-and-after look comparisons, logarithmic transform curves, and film emulation studies are currently being assembled for gallery exhibition.
-              </p>
-              <div class="slate-tags">
-                <span class="slate-tag">REC.709 TRANSFORMS</span>
-                <span class="slate-tag">SPLIT-TONING STUDIES</span>
-                <span class="slate-tag">COLOR TIMING</span>
-                <span class="slate-tag">DAVINCI RESOLVE</span>
-              </div>
-            </div>
-          </div>
-        `;
-        return;
-      }
-
-      container.innerHTML = items.map((item, idx) => {
-        const hasBefore = Boolean(item.originalImage);
-        return `
-          <div class="grade-slider-card" data-grade-index="${idx}">
-            <div class="grade-slider-stage" id="grade-stage-${idx}">
-              <img src="${item.gradedImage}" alt="${item.title} Graded" class="grade-img grade-img-after">
-              ${hasBefore ? `
-                <div class="grade-clipped-layer" id="grade-clip-${idx}" style="width: 50%;">
-                  <img src="${item.originalImage}" alt="${item.title} Original" class="grade-img grade-img-before">
-                  <span class="grade-badge badge-before">ORIGINAL / REC.709</span>
-                </div>
-                <div class="grade-divider-line" id="grade-line-${idx}" style="left: 50%;">
-                  <div class="grade-handle-knob" role="slider" aria-label="Color grade comparison slider" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" tabindex="0">
-                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5">
-                      <polyline points="15 18 9 12 15 6"></polyline>
-                      <polyline points="9 18 15 12 9 6"></polyline>
-                    </svg>
-                  </div>
-                </div>
-              ` : ''}
-              <span class="grade-badge badge-after">FINAL GRADE</span>
-            </div>
-            <div class="grade-info-row">
-              <div class="grade-info-left">
-                <span class="video-card-tag">${item.format || 'Colour Grading Study'}</span>
-                <h4 class="video-card-title" style="margin-top: 4px; margin-bottom: 4px;">${item.title}</h4>
-                ${item.description ? `<p class="video-card-desc">${item.description}</p>` : ''}
-              </div>
-              ${item.software ? `
-                <div class="grade-info-right">
-                  <span class="pill-label">SOFTWARE</span>
-                  <span class="pill-value">${item.software}</span>
-                </div>
-              ` : ''}
-            </div>
-          </div>
-        `;
-      }).join('');
-
-      // Wire interactive split sliders for items with both before & after images
-      items.forEach((item, idx) => {
-        if (!item.originalImage) return;
-        const stage = document.getElementById(`grade-stage-${idx}`);
-        const clip = document.getElementById(`grade-clip-${idx}`);
-        const line = document.getElementById(`grade-line-${idx}`);
-        const knob = line ? line.querySelector('.grade-handle-knob') : null;
-        if (!stage || !clip || !line) return;
-
-        let isDragging = false;
-
-        const updateSlider = (clientX) => {
-          const rect = stage.getBoundingClientRect();
-          const offsetX = Math.max(0, Math.min(rect.width, clientX - rect.left));
-          const pct = (offsetX / rect.width) * 100;
-          clip.style.width = `${pct}%`;
-          line.style.left = `${pct}%`;
-          if (knob) knob.setAttribute('aria-valuenow', Math.round(pct));
-        };
-
-        stage.addEventListener('mousedown', (e) => {
-          isDragging = true;
-          updateSlider(e.clientX);
-        });
-
-        window.addEventListener('mousemove', (e) => {
-          if (!isDragging) return;
-          updateSlider(e.clientX);
-        });
-
-        window.addEventListener('mouseup', () => {
-          isDragging = false;
-        });
-
-        // Touch support for mobile
-        stage.addEventListener('touchstart', (e) => {
-          if (e.touches && e.touches[0]) {
-            isDragging = true;
-            updateSlider(e.touches[0].clientX);
-          }
-        }, { passive: true });
-
-        window.addEventListener('touchmove', (e) => {
-          if (!isDragging || !e.touches || !e.touches[0]) return;
-          updateSlider(e.touches[0].clientX);
-        }, { passive: true });
-
-        window.addEventListener('touchend', () => {
-          isDragging = false;
-        });
-
-        // Keyboard support (Left / Right arrow keys)
-        if (knob) {
-          knob.addEventListener('keydown', (e) => {
-            let current = parseFloat(line.style.left) || 50;
-            if (e.key === 'ArrowLeft') {
-              e.preventDefault();
-              current = Math.max(0, current - 5);
-              clip.style.width = `${current}%`;
-              line.style.left = `${current}%`;
-              knob.setAttribute('aria-valuenow', Math.round(current));
-            } else if (e.key === 'ArrowRight') {
-              e.preventDefault();
-              current = Math.min(100, current + 5);
-              clip.style.width = `${current}%`;
-              line.style.left = `${current}%`;
-              knob.setAttribute('aria-valuenow', Math.round(current));
-            }
-          });
-        }
-      });
-    };
-
-    // 5. Dynamic Visual Experiments Rendering (Only displayed when items exist)
+    // 4. Dynamic Visual Experiments Rendering (Only displayed when items exist)
     const renderExperiments = () => {
       const section = document.getElementById('video-subsection-experiments');
       const container = document.getElementById('video-experiments-grid');
@@ -1850,13 +1693,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Initial Dynamic Renders
     renderEditingGrid();
-    renderColourGrading();
     renderExperiments();
 
     // Expose API for external additions and verification
     window.VIDEO_GALLERY_API = {
       renderEditing: renderEditingGrid,
-      renderColourGrading: renderColourGrading,
       renderExperiments: renderExperiments,
       openCinema: openCinemaModal,
       closeCinema: closeCinemaModal
@@ -1890,4 +1731,224 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   initBackToTop();
+});
+
+
+// ============================================================================
+// PERSISTENT LEFT-EDGE GLASSMORPHISM INDEX PANEL CONTROLLER
+// ============================================================================
+document.addEventListener('DOMContentLoaded', () => {
+  const trigger = document.getElementById('site-index-trigger');
+  const panel = document.getElementById('site-index-overlay');
+  const closeBtn = document.getElementById('site-index-close');
+
+  if (!trigger || !panel) return;
+
+  const navLinks = Array.from(panel.querySelectorAll('.index-nav-link'));
+  const sectionEntries = navLinks
+    .map((link) => {
+      const selector = link.getAttribute('data-index-target') || link.getAttribute('href');
+      const section = selector ? document.querySelector(selector) : null;
+      return section ? { link, section } : null;
+    })
+    .filter(Boolean);
+
+  const HOVER_CLOSE_DELAY_MS = 320;
+  let isOpen = false;
+  let isPointerInPanel = false;
+  let isPointerInTrigger = false;
+  let openedViaTouch = false;
+  let hoverCloseTimer = null;
+  let lastAutoOpenedAt = 0;
+  let lastFocusedElement = null;
+  let scrollSpyRaf = null;
+
+  const clearHoverCloseTimer = () => {
+    if (hoverCloseTimer !== null) {
+      clearTimeout(hoverCloseTimer);
+      hoverCloseTimer = null;
+    }
+  };
+
+  const updateActiveSection = () => {
+    scrollSpyRaf = null;
+    if (sectionEntries.length === 0) return;
+
+    const viewportH = window.innerHeight || document.documentElement.clientHeight || 800;
+    const scrollBottom = (window.pageYOffset || document.documentElement.scrollTop || 0) + viewportH;
+    const docHeight = document.documentElement.scrollHeight;
+    let activeEntry = null;
+
+    if (docHeight > viewportH && scrollBottom >= docHeight - 36) {
+      activeEntry = sectionEntries[sectionEntries.length - 1];
+    } else {
+      for (const entry of sectionEntries) {
+        const rect = entry.section.getBoundingClientRect();
+        if (rect.top <= viewportH * 0.45 && rect.bottom > viewportH * 0.15) {
+          activeEntry = entry;
+        }
+      }
+    }
+
+    sectionEntries.forEach(({ link }) => {
+      const isActive = Boolean(activeEntry && activeEntry.link === link);
+      link.classList.toggle('is-active', isActive);
+      if (isActive) {
+        link.setAttribute('aria-current', 'location');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  };
+
+  const scheduleScrollSpy = () => {
+    if (scrollSpyRaf !== null) return;
+    scrollSpyRaf = requestAnimationFrame(updateActiveSection);
+  };
+
+  const openIndexPanel = () => {
+    clearHoverCloseTimer();
+    if (isOpen) return;
+
+    lastFocusedElement = document.activeElement;
+    isOpen = true;
+    panel.classList.add('is-open');
+    panel.setAttribute('aria-hidden', 'false');
+    trigger.classList.add('is-panel-open');
+    trigger.setAttribute('aria-expanded', 'true');
+    updateActiveSection();
+  };
+
+  const closeIndexPanel = ({ restoreFocus = false } = {}) => {
+    clearHoverCloseTimer();
+    if (!isOpen) return;
+
+    isOpen = false;
+    openedViaTouch = false;
+    lastAutoOpenedAt = 0;
+    panel.classList.remove('is-open');
+    panel.setAttribute('aria-hidden', 'true');
+    trigger.classList.remove('is-panel-open');
+    trigger.setAttribute('aria-expanded', 'false');
+
+    if (restoreFocus && lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+      lastFocusedElement.focus({ preventScroll: true });
+    }
+    lastFocusedElement = null;
+  };
+
+  const canHoverOpen = () => (
+    window.innerWidth > 767 &&
+    (!window.matchMedia || window.matchMedia('(hover: hover) and (pointer: fine)').matches)
+  );
+
+  const scheduleHoverClose = () => {
+    if (!isOpen || openedViaTouch || !canHoverOpen() || isPointerInPanel || isPointerInTrigger) return;
+    clearHoverCloseTimer();
+    hoverCloseTimer = setTimeout(() => {
+      hoverCloseTimer = null;
+      if (isOpen && !openedViaTouch && canHoverOpen() && !isPointerInPanel && !isPointerInTrigger) {
+        closeIndexPanel({ restoreFocus: false });
+      }
+    }, HOVER_CLOSE_DELAY_MS);
+  };
+
+  trigger.addEventListener('pointerdown', (e) => {
+    openedViaTouch = e.pointerType === 'touch' || e.pointerType === 'pen';
+  });
+
+  trigger.addEventListener('touchstart', () => {
+    openedViaTouch = true;
+  }, { passive: true });
+
+  trigger.addEventListener('click', () => {
+    if (isOpen) {
+      if (performance.now() - lastAutoOpenedAt < 650) {
+        lastAutoOpenedAt = 0;
+        return;
+      }
+      closeIndexPanel({ restoreFocus: false });
+    } else {
+      openIndexPanel();
+    }
+  });
+
+  // Hovering the glass INDEX button opens the panel on desktop fine pointers; trigger + panel share one hover zone
+  trigger.addEventListener('pointerenter', (e) => {
+    if (e.pointerType !== 'mouse' || !canHoverOpen()) return;
+    openedViaTouch = false;
+    isPointerInTrigger = true;
+    clearHoverCloseTimer();
+    if (!isOpen) {
+      lastAutoOpenedAt = performance.now();
+      openIndexPanel();
+    }
+  });
+
+  trigger.addEventListener('pointerleave', (e) => {
+    if (e.pointerType !== 'mouse' || !canHoverOpen()) return;
+    isPointerInTrigger = false;
+    scheduleHoverClose();
+  });
+
+  panel.addEventListener('pointerenter', (e) => {
+    if (e.pointerType !== 'mouse' || !canHoverOpen()) return;
+    openedViaTouch = false;
+    isPointerInPanel = true;
+    clearHoverCloseTimer();
+  });
+
+  panel.addEventListener('pointerleave', (e) => {
+    if (e.pointerType !== 'mouse' || !canHoverOpen()) return;
+    isPointerInPanel = false;
+    scheduleHoverClose();
+  });
+
+  if (closeBtn) {
+    closeBtn.addEventListener('click', () => {
+      closeIndexPanel({ restoreFocus: true });
+    });
+  }
+
+  // Close when clicking or tapping outside the glass panel and trigger
+  document.addEventListener('pointerdown', (e) => {
+    if (!isOpen) return;
+    if (panel.contains(e.target) || trigger.contains(e.target)) return;
+    closeIndexPanel({ restoreFocus: false });
+  });
+
+  // Smooth scroll to target section and close panel
+  navLinks.forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const selector = link.getAttribute('data-index-target') || link.getAttribute('href');
+      const targetEl = selector ? document.querySelector(selector) : null;
+
+      closeIndexPanel({ restoreFocus: false });
+
+      if (targetEl) {
+        const isReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        requestAnimationFrame(() => {
+          targetEl.scrollIntoView({
+            behavior: isReduced ? 'auto' : 'smooth',
+            block: 'start'
+          });
+        });
+      }
+    });
+  });
+
+  // Escape closes the panel and restores focus to trigger
+  document.addEventListener('keydown', (e) => {
+    if (!isOpen) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      e.stopPropagation();
+      closeIndexPanel({ restoreFocus: true });
+    }
+  });
+
+  window.addEventListener('scroll', scheduleScrollSpy, { passive: true });
+  window.addEventListener('resize', scheduleScrollSpy, { passive: true });
+  updateActiveSection();
 });

@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NEHA TRIVEDI | Graphic Designer || Aspiring Filmmaker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Portfolio</title>
   
   <!-- SEO & Social Sharing Meta Tags -->
   <meta name="description" content="Neha Trivedi — Graphic Designer || Aspiring Filmmaker.">
@@ -14,13 +14,19 @@
   <meta property="og:description" content="Graphic Designer || Aspiring Filmmaker">
   <meta property="og:type" content="website">
 
-  <!-- SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <!-- Favicon & Browser Tab Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png?v=3">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png?v=3">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/images/favicon-48x48.png?v=3">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192x192.png?v=3">
+  <link rel="shortcut icon" href="favicon.ico?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="site.webmanifest?v=3">
 
-  <!-- Google Fonts: Inter (Sans Subtitle), Rubik Wet Paint / Cinzel (Fallbacks) -->
+  <!-- Google Fonts: Inter (Sans Subtitle), Syne (Editorial Index), Rubik Wet Paint / Cinzel (Fallbacks) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700&family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700&family=Rubik+Wet+Paint&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 
   <!-- Preload Character Avatar Images for Instant Hover/Touch Transition -->
   <link rel="preload" as="image" href="assets/images/character.png">
@@ -39,7 +45,7 @@
   <link rel="preload" as="image" href="assets/images/heartbreak-szn-front.png">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=4.5">
+  <link rel="stylesheet" href="style.css?v=5.0">
 
   <!-- Desktop Cinematic Opening Animation: Session Check (Executes synchronously before render) -->
   <script>
@@ -58,20 +64,34 @@
 </head>
 <body>
 
+  <!-- Persistent Top-Left Navigation Trigger -->
+  <button
+    type="button"
+    class="site-index-trigger"
+    id="site-index-trigger"
+    aria-haspopup="true"
+    aria-expanded="false"
+    aria-controls="site-index-overlay"
+    aria-label="Toggle portfolio navigation index"
+  >
+    <span class="index-trigger-label">INDEX</span>
+    <span class="index-trigger-plus" aria-hidden="true">+</span>
+  </button>
+
   <!-- ========================================================================
        HOMEPAGE COMPOSITION: EXACT RECREATION OF ORIGINAL PNG DESIGN
        ======================================================================== -->
   <main id="main-content">
     <section class="hero-section" aria-label="Neha Trivedi Portfolio">
       
-      <!-- Authentic Spiral PNG Decorative Layer (Artboard 1.svg Diagonal Framing) -->
+      <!-- Authentic Spiral PNG Decorative Layer (Top-Right & Bottom-Left Framing) -->
       <div class="hero-spiral-layer" aria-hidden="true">
-        <!-- Top-Left Spiral: Oversized framing (matching original PNG) -->
-        <div class="spiral-anchor spiral-anchor-top-left">
+        <!-- Top-Right Spiral: Oversized framing (matching original PNG) -->
+        <div class="spiral-anchor spiral-anchor-top-right">
           <img src="assets/images/spiral.png" alt="" class="spiral-spin" width="500" height="500">
         </div>
-        <!-- Bottom-Right Spiral: Oversized framing (matching original PNG) -->
-        <div class="spiral-anchor spiral-anchor-bottom-right">
+        <!-- Bottom-Left Spiral: Oversized framing (matching original PNG) -->
+        <div class="spiral-anchor spiral-anchor-bottom-left">
           <img src="assets/images/spiral.png" alt="" class="spiral-spin" width="500" height="500">
         </div>
       </div>
@@ -696,7 +716,7 @@
          - Films, edits, experiments and visual studies
          - Cinematic presentation with 16:9 responsive video frame
          - Featured: The Last Goodbye (Short Film)
-         - Subsections: Video Editing, Colour Grading, Visual Experiments
+         - Subsections: Video Editing, Visual Experiments
          - Data-driven extensible registry with dedicated cinema overlay
          ====================================================================== -->
     <section class="video-gallery-section" id="video-gallery" aria-label="Video Gallery &amp; Moving Image Exhibition">
@@ -945,29 +965,11 @@
           </div>
         </div>
 
-        <!-- 4. SUBSECTION: COLOUR GRADING -->
-        <div class="video-subsection video-reveal" id="video-subsection-grading">
-          <div class="video-sub-header">
-            <div class="video-sub-kicker">
-              <span class="sub-kicker-num">02</span>
-              <span class="sub-kicker-line" aria-hidden="true"></span>
-              <span class="sub-kicker-text">LOOK DEVELOPMENT</span>
-            </div>
-            <h3 class="video-sub-title">COLOUR GRADING</h3>
-            <p class="video-sub-desc">Tone curve studies, cinematic contrast modeling and palette design.</p>
-          </div>
-
-          <!-- Dynamic Container for Colour Grading Projects -->
-          <div class="video-grading-container" id="video-grading-container">
-            <!-- Populated by script.js from VIDEO_GALLERY_DATA.colourGrading -->
-          </div>
-        </div>
-
-        <!-- 5. SUBSECTION: VISUAL EXPERIMENTS (Conditional — only displayed when items exist) -->
+        <!-- 4. SUBSECTION: VISUAL EXPERIMENTS (Conditional — only displayed when items exist) -->
         <div class="video-subsection video-reveal" id="video-subsection-experiments" style="display: none;">
           <div class="video-sub-header">
             <div class="video-sub-kicker">
-              <span class="sub-kicker-num">03</span>
+              <span class="sub-kicker-num">02</span>
               <span class="sub-kicker-line" aria-hidden="true"></span>
               <span class="sub-kicker-text">LABORATORY</span>
             </div>
@@ -1239,8 +1241,99 @@
     </div>
   </div>
 
+  <!-- ========================================================================
+       PERSISTENT LEFT-EDGE GLASSMORPHISM INDEX PANEL
+       ======================================================================== -->
+  <aside
+    class="site-index-panel"
+    id="site-index-overlay"
+    aria-label="Portfolio navigation index"
+    aria-hidden="true"
+  >
+    <span class="index-mobile-label" aria-hidden="true">INDEX</span>
+
+    <button
+      type="button"
+      class="index-close-btn"
+      id="site-index-close"
+      aria-label="Close navigation index"
+    >
+      <span class="index-close-label">CLOSE</span>
+      <span class="index-close-glyph" aria-hidden="true">×</span>
+    </button>
+
+    <div class="index-panel-inner">
+      <header class="index-panel-header">
+        <div class="index-heading-group">
+          <span class="index-kicker">
+            <span class="index-kicker-dot" aria-hidden="true"></span>
+            <span class="index-kicker-text">PORTFOLIO DIRECTORY</span>
+          </span>
+          <h2 class="index-panel-heading" id="site-index-heading">INDEX</h2>
+        </div>
+      </header>
+
+      <nav class="index-nav" aria-label="Portfolio sections">
+        <ol class="index-nav-list">
+          <li class="index-nav-item">
+            <a href="#graphic-design" class="index-nav-link" data-index-target="#graphic-design">
+              <span class="index-entry-content">
+                <span class="index-entry-row">
+                  <span class="index-entry-num">01</span>
+                  <span class="index-entry-dash" aria-hidden="true">—</span>
+                  <span class="index-entry-title">Graphic Design</span>
+                </span>
+                <span class="index-entry-desc">CASSETTES, COVERS &amp; PRINT</span>
+              </span>
+              <span class="index-entry-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="index-nav-item">
+            <a href="#web-interactive" class="index-nav-link" data-index-target="#web-interactive">
+              <span class="index-entry-content">
+                <span class="index-entry-row">
+                  <span class="index-entry-num">02</span>
+                  <span class="index-entry-dash" aria-hidden="true">—</span>
+                  <span class="index-entry-title">Web &amp; Interactive</span>
+                </span>
+                <span class="index-entry-desc">DIGITAL STUDIES &amp; INTERFACES</span>
+              </span>
+              <span class="index-entry-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="index-nav-item">
+            <a href="#video-gallery" class="index-nav-link" data-index-target="#video-gallery">
+              <span class="index-entry-content">
+                <span class="index-entry-row">
+                  <span class="index-entry-num">03</span>
+                  <span class="index-entry-dash" aria-hidden="true">—</span>
+                  <span class="index-entry-title">Video &amp; Moving Image</span>
+                </span>
+                <span class="index-entry-desc">SHORT FILMS &amp; EDITS</span>
+              </span>
+              <span class="index-entry-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="index-nav-item">
+            <a href="#contact" class="index-nav-link" data-index-target="#contact">
+              <span class="index-entry-content">
+                <span class="index-entry-row">
+                  <span class="index-entry-num">04</span>
+                  <span class="index-entry-dash" aria-hidden="true">—</span>
+                  <span class="index-entry-title">Contact</span>
+                </span>
+                <span class="index-entry-desc">INQUIRIES &amp; CHANNELS</span>
+              </span>
+              <span class="index-entry-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ol>
+      </nav>
+    </div>
+  </aside>
+
   <!-- Subtle Text Interaction Script -->
-  <script src="script.js?v=4.3"></script>
+  <script src="script.js?v=4.8"></script>
 </body>
 </html>
 

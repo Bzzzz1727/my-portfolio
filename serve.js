@@ -13,6 +13,8 @@ const MIME = {
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
   '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
+  '.webmanifest': 'application/manifest+json',
   '.otf': 'font/otf',
   '.woff2': 'font/woff2',
   '.mp4': 'video/mp4',
